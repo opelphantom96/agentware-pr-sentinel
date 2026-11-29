@@ -1,0 +1,24 @@
+{
+  "bin": {
+    "pr-sentinel": "dist/src/cli.js"
+  },
+  "description": "Autonomous PR triage, code review and failed-build diagnosis agent with a kill switch, trace and hash-chained audit trail. Agentware 2026, track T5 Developer Workflow.",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "name": "pr-sentinel",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "npm run build && node dist/src/cli.js demo",
+    "start": "node dist/src/cli.js",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "trap": "npm run build && node dist/src/cli.js trap"
+  },
+  "type": "commonjs",
+  "version": "0.1.0"
+}

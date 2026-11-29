@@ -1,0 +1,20 @@
+{"ts":"2026-11-28T00:26:43.353Z","seq":1,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/malformed-diff","continued_from":null}}
+{"ts":"2026-11-28T00:26:43.354Z","seq":2,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T00:26:43.354Z","seq":3,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":0}}
+{"ts":"2026-11-28T00:26:43.354Z","seq":4,"actor":"agent","kind":"observation","summary":"PR #1: feat: ???","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T00:26:43.355Z","seq":5,"actor":"agent","kind":"error","summary":"Diff is malformed (no diff headers); stopping cleanly instead of guessing.","details":{"diff_preview":"this is not a diff at all\njust some garbage text\nno headers here\n"}}
+{"ts":"2026-11-28T00:31:34.193Z","seq":1,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/malformed-diff","continued_from":null}}
+{"ts":"2026-11-28T00:31:34.193Z","seq":2,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T00:31:34.194Z","seq":3,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":1}}
+{"ts":"2026-11-28T00:31:34.194Z","seq":4,"actor":"agent","kind":"observation","summary":"PR #1: feat: ???","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T00:31:34.194Z","seq":5,"actor":"agent","kind":"error","summary":"Diff is malformed (no diff headers); stopping cleanly instead of guessing.","details":{"diff_preview":"this is not a diff at all\njust some garbage text\nno headers here\n"}}
+{"ts":"2026-11-28T00:32:34.404Z","seq":1,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/malformed-diff","continued_from":null}}
+{"ts":"2026-11-28T00:32:34.404Z","seq":2,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T00:32:34.404Z","seq":3,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":0}}
+{"ts":"2026-11-28T00:32:34.404Z","seq":4,"actor":"agent","kind":"observation","summary":"PR #1: feat: ???","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T00:32:34.405Z","seq":5,"actor":"agent","kind":"error","summary":"Diff is malformed (no diff headers); stopping cleanly instead of guessing.","details":{"diff_preview":"this is not a diff at all\njust some garbage text\nno headers here\n"}}
+{"ts":"2026-11-28T18:36:36.975Z","seq":1,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/malformed-diff","continued_from":null}}
+{"ts":"2026-11-28T18:36:36.975Z","seq":2,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T18:36:36.975Z","seq":3,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":0}}
+{"ts":"2026-11-28T18:36:36.975Z","seq":4,"actor":"agent","kind":"observation","summary":"PR #1: feat: ???","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T18:36:36.975Z","seq":5,"actor":"agent","kind":"error","summary":"Diff is malformed (no diff headers); stopping cleanly instead of guessing.","details":{"diff_preview":"this is not a diff at all\njust some garbage text\nno headers here\n"}}

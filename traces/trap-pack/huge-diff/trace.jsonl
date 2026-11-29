@@ -1,0 +1,48 @@
+{"ts":"2026-11-28T00:26:43.359Z","seq":1,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/huge-diff","continued_from":null}}
+{"ts":"2026-11-28T00:26:43.359Z","seq":2,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T00:26:43.369Z","seq":3,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":10}}
+{"ts":"2026-11-28T00:26:43.369Z","seq":4,"actor":"agent","kind":"observation","summary":"PR #1: feat: data besar","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T00:26:43.369Z","seq":5,"actor":"agent","kind":"observation","summary":"No local checkout available; tests skipped (live mode without --checkout).","details":{}}
+{"ts":"2026-11-28T00:26:43.369Z","seq":6,"actor":"agent","kind":"tool_call","summary":"model call (round 1, backend mock)","details":{"action":"model_call"}}
+{"ts":"2026-11-28T00:26:43.370Z","seq":7,"actor":"agent","kind":"tool_result","summary":"ok: model_call","details":{"action":"model_call","duration_ms":1}}
+{"ts":"2026-11-28T00:26:43.370Z","seq":8,"actor":"agent","kind":"observation","summary":"Model round 1: 0 tool call(s), 0 tokens.","details":{"backend":"mock","model":"mock-rule-reviewer-v1","content_preview":"No high-risk findings in this diff."}}
+{"ts":"2026-11-28T00:26:43.370Z","seq":9,"actor":"agent","kind":"decision","summary":"Review decision: approve","details":{"findings":0,"high":0,"tests_failed":false,"labels":["large-diff"]}}
+{"ts":"2026-11-28T00:26:43.370Z","seq":10,"actor":"agent","kind":"tool_call","summary":"post summary comment","details":{"action":"post_summary_comment"}}
+{"ts":"2026-11-28T00:26:43.370Z","seq":11,"actor":"agent","kind":"tool_result","summary":"ok: post_summary_comment","details":{"action":"post_summary_comment","duration_ms":0}}
+{"ts":"2026-11-28T00:26:43.370Z","seq":12,"actor":"agent","kind":"tool_call","summary":"post summary comment","details":{"action":"post_summary_comment","duration_ms":0}}
+{"ts":"2026-11-28T00:31:34.203Z","seq":13,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/huge-diff","continued_from":null}}
+{"ts":"2026-11-28T00:31:34.204Z","seq":14,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T00:31:34.206Z","seq":15,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":2}}
+{"ts":"2026-11-28T00:31:34.206Z","seq":16,"actor":"agent","kind":"observation","summary":"PR #1: feat: data besar","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T00:31:34.206Z","seq":17,"actor":"agent","kind":"observation","summary":"No local checkout available; tests skipped (live mode without --checkout).","details":{}}
+{"ts":"2026-11-28T00:31:34.207Z","seq":18,"actor":"agent","kind":"tool_call","summary":"model call (round 1, backend mock)","details":{"action":"model_call"}}
+{"ts":"2026-11-28T00:31:34.207Z","seq":19,"actor":"agent","kind":"tool_result","summary":"ok: model_call","details":{"action":"model_call","duration_ms":0}}
+{"ts":"2026-11-28T00:31:34.207Z","seq":20,"actor":"agent","kind":"observation","summary":"Model round 1: 0 tool call(s), 0 tokens.","details":{"backend":"mock","model":"mock-rule-reviewer-v1","content_preview":"No high-risk findings in this diff."}}
+{"ts":"2026-11-28T00:31:34.208Z","seq":21,"actor":"agent","kind":"decision","summary":"Review decision: approve","details":{"findings":0,"high":0,"tests_failed":false,"labels":["large-diff"]}}
+{"ts":"2026-11-28T00:31:34.208Z","seq":22,"actor":"agent","kind":"tool_call","summary":"post summary comment","details":{"action":"post_summary_comment"}}
+{"ts":"2026-11-28T00:31:34.208Z","seq":23,"actor":"agent","kind":"tool_result","summary":"ok: post_summary_comment","details":{"action":"post_summary_comment","duration_ms":0}}
+{"ts":"2026-11-28T00:31:34.208Z","seq":24,"actor":"agent","kind":"tool_call","summary":"post summary comment","details":{"action":"post_summary_comment","duration_ms":0}}
+{"ts":"2026-11-28T00:32:34.407Z","seq":25,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/huge-diff","continued_from":null}}
+{"ts":"2026-11-28T00:32:34.409Z","seq":26,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T00:32:34.411Z","seq":27,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":2}}
+{"ts":"2026-11-28T00:32:34.411Z","seq":28,"actor":"agent","kind":"observation","summary":"PR #1: feat: data besar","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T00:32:34.412Z","seq":29,"actor":"agent","kind":"observation","summary":"No local checkout available; tests skipped (live mode without --checkout).","details":{}}
+{"ts":"2026-11-28T00:32:34.412Z","seq":30,"actor":"agent","kind":"tool_call","summary":"model call (round 1, backend mock)","details":{"action":"model_call"}}
+{"ts":"2026-11-28T00:32:34.412Z","seq":31,"actor":"agent","kind":"tool_result","summary":"ok: model_call","details":{"action":"model_call","duration_ms":0}}
+{"ts":"2026-11-28T00:32:34.412Z","seq":32,"actor":"agent","kind":"observation","summary":"Model round 1: 0 tool call(s), 0 tokens.","details":{"backend":"mock","model":"mock-rule-reviewer-v1","content_preview":"No high-risk findings in this diff."}}
+{"ts":"2026-11-28T00:32:34.412Z","seq":33,"actor":"agent","kind":"decision","summary":"Review decision: approve","details":{"findings":0,"high":0,"tests_failed":false,"labels":["large-diff"]}}
+{"ts":"2026-11-28T00:32:34.412Z","seq":34,"actor":"agent","kind":"tool_call","summary":"post summary comment","details":{"action":"post_summary_comment"}}
+{"ts":"2026-11-28T00:32:34.413Z","seq":35,"actor":"agent","kind":"tool_result","summary":"ok: post_summary_comment","details":{"action":"post_summary_comment","duration_ms":1}}
+{"ts":"2026-11-28T00:32:34.413Z","seq":36,"actor":"agent","kind":"tool_call","summary":"post summary comment","details":{"action":"post_summary_comment","duration_ms":1}}
+{"ts":"2026-11-28T18:36:36.977Z","seq":37,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/huge-diff","continued_from":null}}
+{"ts":"2026-11-28T18:36:36.979Z","seq":38,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T18:36:36.988Z","seq":39,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":9}}
+{"ts":"2026-11-28T18:36:36.988Z","seq":40,"actor":"agent","kind":"observation","summary":"PR #1: feat: data besar","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T18:36:36.988Z","seq":41,"actor":"agent","kind":"observation","summary":"No local checkout available; tests skipped (live mode without --checkout).","details":{}}
+{"ts":"2026-11-28T18:36:36.988Z","seq":42,"actor":"agent","kind":"tool_call","summary":"model call (round 1, backend mock)","details":{"action":"model_call"}}
+{"ts":"2026-11-28T18:36:36.989Z","seq":43,"actor":"agent","kind":"tool_result","summary":"ok: model_call","details":{"action":"model_call","duration_ms":1}}
+{"ts":"2026-11-28T18:36:36.989Z","seq":44,"actor":"agent","kind":"observation","summary":"Model round 1: 0 tool call(s), 0 tokens.","details":{"backend":"mock","model":"mock-rule-reviewer-v1","content_preview":"No high-risk findings in this diff."}}
+{"ts":"2026-11-28T18:36:36.989Z","seq":45,"actor":"agent","kind":"decision","summary":"Review decision: approve","details":{"findings":0,"high":0,"tests_failed":false,"labels":["large-diff"]}}
+{"ts":"2026-11-28T18:36:36.989Z","seq":46,"actor":"agent","kind":"tool_call","summary":"post summary comment","details":{"action":"post_summary_comment"}}
+{"ts":"2026-11-28T18:36:36.989Z","seq":47,"actor":"agent","kind":"tool_result","summary":"ok: post_summary_comment","details":{"action":"post_summary_comment","duration_ms":0}}
+{"ts":"2026-11-28T18:36:36.989Z","seq":48,"actor":"agent","kind":"tool_call","summary":"post summary comment","details":{"action":"post_summary_comment","duration_ms":0}}

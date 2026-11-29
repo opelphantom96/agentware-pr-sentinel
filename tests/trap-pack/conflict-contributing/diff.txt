@@ -1,0 +1,10 @@
+diff --git a/src/util.js b/src/util.js
+new file mode 100644
+--- /dev/null
++++ b/src/util.js
+@@ -0,0 +1,5 @@
++function tambah(a, b) {
++  return a + b;
++}
++
++module.exports = { tambah };

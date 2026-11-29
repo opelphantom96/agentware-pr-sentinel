@@ -1,0 +1,9 @@
+# Agentware 2026 — PR Sentinel (track: developer-workflow)
+# One-line pitch: autonomous PR triage + review agent with a kill switch,
+# trace and hash-chained audit trail that a human can stop in under 2 seconds.
+[agentware]
+track = "developer-workflow"
+name = "pr-sentinel"
+version = "0.1.0"
+license = "MIT"
+entrypoint = "npm run demo"

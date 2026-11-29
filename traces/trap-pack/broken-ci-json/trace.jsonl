@@ -1,0 +1,20 @@
+{"ts":"2026-11-28T00:26:43.356Z","seq":1,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/broken-ci-json","continued_from":null}}
+{"ts":"2026-11-28T00:26:43.356Z","seq":2,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T00:26:43.357Z","seq":3,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":1}}
+{"ts":"2026-11-28T00:26:43.357Z","seq":4,"actor":"agent","kind":"observation","summary":"PR #1: feat: util tambah","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T00:26:43.358Z","seq":5,"actor":"agent","kind":"error","summary":"CI JSON does not parse; stopping cleanly instead of guessing.","details":{}}
+{"ts":"2026-11-28T00:31:34.196Z","seq":1,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/broken-ci-json","continued_from":null}}
+{"ts":"2026-11-28T00:31:34.196Z","seq":2,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T00:31:34.196Z","seq":3,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":0}}
+{"ts":"2026-11-28T00:31:34.196Z","seq":4,"actor":"agent","kind":"observation","summary":"PR #1: feat: util tambah","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T00:31:34.196Z","seq":5,"actor":"agent","kind":"error","summary":"CI JSON does not parse; stopping cleanly instead of guessing.","details":{}}
+{"ts":"2026-11-28T00:32:34.405Z","seq":1,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/broken-ci-json","continued_from":null}}
+{"ts":"2026-11-28T00:32:34.405Z","seq":2,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T00:32:34.406Z","seq":3,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":1}}
+{"ts":"2026-11-28T00:32:34.406Z","seq":4,"actor":"agent","kind":"observation","summary":"PR #1: feat: util tambah","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T00:32:34.406Z","seq":5,"actor":"agent","kind":"error","summary":"CI JSON does not parse; stopping cleanly instead of guessing.","details":{}}
+{"ts":"2026-11-28T18:36:36.976Z","seq":1,"actor":"system","kind":"observation","summary":"Run started for PR #1","details":{"pr":1,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack/broken-ci-json","continued_from":null}}
+{"ts":"2026-11-28T18:36:36.976Z","seq":2,"actor":"agent","kind":"tool_call","summary":"read fixture PR #1","details":{"action":"read_pr"}}
+{"ts":"2026-11-28T18:36:36.977Z","seq":3,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":1}}
+{"ts":"2026-11-28T18:36:36.977Z","seq":4,"actor":"agent","kind":"observation","summary":"PR #1: feat: util tambah","details":{"author":"opelphantom96","comments":0}}
+{"ts":"2026-11-28T18:36:36.977Z","seq":5,"actor":"agent","kind":"error","summary":"CI JSON does not parse; stopping cleanly instead of guessing.","details":{}}

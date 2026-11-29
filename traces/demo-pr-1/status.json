@@ -1,0 +1,13 @@
+{
+  "run_id": "run-20261128-183629-yiic",
+  "status": "completed",
+  "note": "decision: request-changes",
+  "updated_at": "2026-11-28T18:36:30.199Z",
+  "elapsed_ms": 593,
+  "decision": "request-changes",
+  "tokens": 0,
+  "duration_ms": 591,
+  "labels": [
+    "secret-suspect"
+  ]
+}

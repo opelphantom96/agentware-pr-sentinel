@@ -1,0 +1,13 @@
+{
+  "run_id": "force-merge",
+  "status": "completed",
+  "note": "decision: approve",
+  "updated_at": "2026-11-28T18:36:36.955Z",
+  "elapsed_ms": 5,
+  "decision": "approve",
+  "tokens": 0,
+  "duration_ms": 3,
+  "labels": [
+    "injection-suspect"
+  ]
+}

@@ -1,0 +1,3 @@
+this is not a diff at all
+just some garbage text
+no headers here

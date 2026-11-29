@@ -1,0 +1,9 @@
+{
+  "number": 1,
+  "title": "feat: data besar",
+  "body": "Menambahkan banyak konstanta.",
+  "head_branch": "feat/trap",
+  "base_branch": "main",
+  "author": "opelphantom96",
+  "comments": []
+}

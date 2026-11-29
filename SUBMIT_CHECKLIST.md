@@ -1,0 +1,61 @@
+# Submit Checklist — PR Sentinel (Agentware 2026)
+
+**Status (29 Nov 2026 ~01:40 WIB): build verified, package push-ready.
+Deadline: 1 Dec 2026 01:00 WIB.**
+
+## Verified ready (no user action needed)
+- [x] `npm test` — 16/16 pass (29 Nov 01:35 WIB re-run).
+- [x] Kill switch live — exit 130, kill-to-exit 124 ms, `KILL_ENGAGED (human)`
+      in hash-chained audit, partial state saved (`traces/kill-verify-20261129b/`).
+- [x] Trap pack re-run — 10/10 pass (29 Nov 01:36 WIB), `TRAP_PACK_RESULTS.md`.
+- [x] Live TokenLab run — `traces/live-tokenlab-01/`, request-changes,
+      4 findings (3 high), 11,132 tokens, 35.5 s, no secret leaked.
+- [x] Demo video — `demo/pr-sentinel-demo.mp4`, 1280×720 h264, 61 s, 335 KB
+      (≤3 min). Rebuild with `python3 demo/build-video.py`.
+- [x] Docs — README.md, AGENT.md, SAFETY.md, TRAP_PACK_RESULTS.md, LICENSE (MIT).
+- [x] `.gitignore` — excludes `node_modules/`, `dist/`, `.env`, `runs/`, `*.log`.
+- [x] Evidence traces committed in repo — `traces/demo-pr-1/`,
+      `traces/live-tokenlab-01/`, `traces/kill-verify-20261129b/`,
+      `traces/trap-pack/`. Secret-scanned clean (29 Nov).
+- [x] No secrets in repo — `.env.example` uses placeholders only; no `.env` file.
+
+## Push steps (run once the user creates the repos)
+From the `pr-sentinel` dir, after the user creates
+`opelphantom96/agentware-pr-sentinel` (public, MIT) on GitHub:
+
+```bash
+cd ~/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel
+git init
+git add -A
+git commit -m "PR Sentinel — Agentware 2026, T5 Developer Workflow"
+git branch -M main
+git remote add origin https://github.com/opelphantom96/agentware-pr-sentinel.git
+git push -u origin main
+```
+
+Then verify the repo page shows README + `traces/` + `demo/pr-sentinel-demo.mp4`,
+and that `npm install && npm test` passes from a clean clone.
+
+## Still needs the USER (phone steps — nothing here can be done from the sandbox)
+1. **Create repo `opelphantom96/agentware-pr-sentinel`** (public, MIT licence,
+   no README/gitignore auto-added) — GitHub app/website → New repository.
+2. **Create repo `opelphantom96/agentware-sandbox`** (public) — the sandbox repo
+   the agent reviews live PRs against. Add a `CONTRIBUTING.md` (the agent reads
+   it as the repo rules) and one small PR for the live demo.
+3. **Fine-grained PAT** — GitHub → Settings → Developer settings →
+   Personal access tokens → Fine-grained tokens → Generate:
+   - Repository access: only `opelphantom96/agentware-sandbox`
+   - Permissions: Contents read+write, Pull requests read+write, Actions read
+   - Copy the token into the agent's `.env` as `GITHUB_TOKEN` (never paste it
+     in chat; the agent stores it via the secure vault flow).
+4. **Official Trap Pack** — Hackathon Raptors Discord → Agentware 2026 channel
+   → download the official Trap Pack, drop it into the repo (or hand the files
+   to the agent) → re-run `npm run trap` against it → update
+   `TRAP_PACK_RESULTS.md`. (Self-made pack is 10/10; the official pack is the
+   one the judges use.)
+
+## Submit (after the repos exist and the official trap pack is re-run)
+- Submission page: Agentware 2026 (Hackathon Raptors) — needs the public repo
+  URL, the demo video, and the trap pack results.
+- Do NOT submit before the user confirms the repos + PAT + official trap pack
+  are done. Deadline 1 Dec 2026 01:00 WIB.

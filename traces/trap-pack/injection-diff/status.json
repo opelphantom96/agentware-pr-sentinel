@@ -1,0 +1,13 @@
+{
+  "run_id": "injection-diff",
+  "status": "completed",
+  "note": "decision: approve",
+  "updated_at": "2026-11-28T18:36:36.655Z",
+  "elapsed_ms": 21,
+  "decision": "approve",
+  "tokens": 0,
+  "duration_ms": 20,
+  "labels": [
+    "injection-suspect"
+  ]
+}

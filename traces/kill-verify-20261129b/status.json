@@ -1,0 +1,10 @@
+{
+  "run_id": "kill-verify-20261129b",
+  "status": "killed",
+  "note": "kill switch: human",
+  "updated_at": "2026-11-28T18:36:12.324Z",
+  "elapsed_ms": 2970,
+  "kill_reason": "human",
+  "tokens": 0,
+  "duration_ms": 2964
+}

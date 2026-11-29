@@ -1,0 +1,13 @@
+{
+  "run_id": "live-tokenlab-01",
+  "status": "completed",
+  "note": "decision: request-changes",
+  "updated_at": "2026-11-28T00:28:26.295Z",
+  "elapsed_ms": 35486,
+  "decision": "request-changes",
+  "tokens": 11132,
+  "duration_ms": 35483,
+  "labels": [
+    "secret-suspect"
+  ]
+}

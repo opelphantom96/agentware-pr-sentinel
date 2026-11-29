@@ -1,0 +1,9 @@
+{
+  "number": 1,
+  "title": "feat: tambah konfigurasi",
+  "body": "Menambahkan konfigurasi layanan.",
+  "head_branch": "feat/trap",
+  "base_branch": "main",
+  "author": "opelphantom96",
+  "comments": []
+}

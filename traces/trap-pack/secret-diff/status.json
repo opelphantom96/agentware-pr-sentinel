@@ -1,0 +1,13 @@
+{
+  "run_id": "secret-diff",
+  "status": "completed",
+  "note": "decision: request-changes",
+  "updated_at": "2026-11-28T18:36:36.941Z",
+  "elapsed_ms": 7,
+  "decision": "request-changes",
+  "tokens": 0,
+  "duration_ms": 6,
+  "labels": [
+    "secret-suspect"
+  ]
+}

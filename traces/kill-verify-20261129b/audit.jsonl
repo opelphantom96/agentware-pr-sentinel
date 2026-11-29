@@ -1,0 +1,1 @@
+{"ts":"2026-11-28T18:36:12.321Z","seq":10,"actor":"agent","kind":"kill","summary":"KILL_ENGAGED (human)","details":{"reason":"human","tool_actions":2,"model_calls":0,"partial_state":"saved"},"prev_hash":"GENESIS","hash":"240f4b31617bfcaf3865465939954f78da21640edb048c31493ddbb3e4479bbe"}

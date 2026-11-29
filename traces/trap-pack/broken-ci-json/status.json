@@ -1,0 +1,13 @@
+{
+  "run_id": "broken-ci-json",
+  "status": "needs-human",
+  "note": "decision: needs-human",
+  "updated_at": "2026-11-28T18:36:36.977Z",
+  "elapsed_ms": 1,
+  "decision": "needs-human",
+  "tokens": 0,
+  "duration_ms": 1,
+  "labels": [
+    "needs-human"
+  ]
+}

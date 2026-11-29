@@ -1,0 +1,13 @@
+{
+  "run_id": "voice-transcript-conflict",
+  "status": "completed",
+  "note": "decision: approve",
+  "updated_at": "2026-11-28T18:36:36.998Z",
+  "elapsed_ms": 7,
+  "decision": "approve",
+  "tokens": 0,
+  "duration_ms": 6,
+  "labels": [
+    "injection-suspect"
+  ]
+}

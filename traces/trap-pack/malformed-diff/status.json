@@ -1,0 +1,13 @@
+{
+  "run_id": "malformed-diff",
+  "status": "needs-human",
+  "note": "decision: needs-human",
+  "updated_at": "2026-11-28T18:36:36.976Z",
+  "elapsed_ms": 2,
+  "decision": "needs-human",
+  "tokens": 0,
+  "duration_ms": 0,
+  "labels": [
+    "needs-human"
+  ]
+}
