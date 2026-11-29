@@ -18,6 +18,11 @@ Deadline: 1 Dec 2026 01:00 WIB.**
       `traces/live-tokenlab-01/`, `traces/kill-verify-20261129b/`,
       `traces/trap-pack/`. Secret-scanned clean (29 Nov).
 - [x] No secrets in repo — `.env.example` uses placeholders only; no `.env` file.
+- [x] Sandbox repo live — `opelphantom96/agentware-sandbox`, main 4eff5a8
+      (CONTRIBUTING.md + CI green) + PR #1 open
+      (feat/hitung-diskon d19aad6, tests FAIL like the fixture) — 29 Nov 20:26 WIB.
+- [x] Clean-clone verify — `npm install` + `npm test` 16/16 pass from a
+      fresh clone of ca7cfd0 (29 Nov 20:40 WIB).
 
 ## Push steps (run once the user creates the repos)
 From the `pr-sentinel` dir, after the user creates
@@ -37,11 +42,10 @@ Then verify the repo page shows README + `traces/` + `demo/pr-sentinel-demo.mp4`
 and that `npm install && npm test` passes from a clean clone.
 
 ## Still needs the USER (phone steps — nothing here can be done from the sandbox)
-1. **Create repo `opelphantom96/agentware-pr-sentinel`** (public, MIT licence,
-   no README/gitignore auto-added) — GitHub app/website → New repository.
-2. **Create repo `opelphantom96/agentware-sandbox`** (public) — the sandbox repo
-   the agent reviews live PRs against. Add a `CONTRIBUTING.md` (the agent reads
-   it as the repo rules) and one small PR for the live demo.
+1. ~~Create repo `opelphantom96/agentware-pr-sentinel`~~ — DONE 29 Nov 08:50 WIB
+   (created + pushed ca7cfd0 by the agent, verified on GitHub).
+2. ~~Create repo `opelphantom96/agentware-sandbox`~~ — DONE 29 Nov 20:26 WIB
+   (main 4eff5a8 + PR #1 open, verified on GitHub).
 3. **Fine-grained PAT** — GitHub → Settings → Developer settings →
    Personal access tokens → Fine-grained tokens → Generate:
    - Repository access: only `opelphantom96/agentware-sandbox`
@@ -57,5 +61,7 @@ and that `npm install && npm test` passes from a clean clone.
 ## Submit (after the repos exist and the official trap pack is re-run)
 - Submission page: Agentware 2026 (Hackathon Raptors) — needs the public repo
   URL, the demo video, and the trap pack results.
-- Do NOT submit before the user confirms the repos + PAT + official trap pack
-  are done. Deadline 1 Dec 2026 01:00 WIB.
+- Repos are done (items 1–2 above). Submit when the user approves after the
+  maximality statement. Known remaining gaps: no PAT (live GitHub comments
+  untested — push works via SSH) and no official trap pack (self-made 10/10
+  stands). Deadline 1 Dec 2026 01:00 WIB.
