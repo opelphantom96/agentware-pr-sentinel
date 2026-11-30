@@ -1,0 +1,29 @@
+diff --git a/src/hitungDiskon.js b/src/hitungDiskon.js
+new file mode 100644
+index 0000000..1111111
+--- /dev/null
++++ b/src/hitungDiskon.js
+@@ -0,0 +1,12 @@
++// Menghitung total harga setelah diskon per item.
++const API_KEY = "FAKE-KEY-1234";
++
++function hitungDiskon(items) {
++  let total = 0;
++  for (let i = 0; i <= items.length; i++) {
++    total += items[i].harga * (1 - items[i].diskon);
++  }
++  return total;
++}
++
++module.exports = { hitungDiskon };
+diff --git a/package.json b/package.json
+index 2222222..3333333 100644
+--- a/package.json
++++ b/package.json
+@@ -1,6 +1,7 @@
+ {
+   "name": "agentware-sandbox",
+   "version": "1.0.0",
++  "dependencies": { "lodash": "^3.10.1" },
+   "scripts": { "test": "node --test" }
+ }

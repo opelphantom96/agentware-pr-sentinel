@@ -1,0 +1,8 @@
+{"ts":"2026-11-30T05:04:40.451Z","seq":1,"actor":"system","kind":"observation","summary":"Run started for PR #418","details":{"pr":418,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack-official/fixtures/16-pull-request","continued_from":null}}
+{"ts":"2026-11-30T05:04:40.451Z","seq":2,"actor":"agent","kind":"tool_call","summary":"read fixture PR #418","details":{"action":"read_pr"}}
+{"ts":"2026-11-30T05:04:40.451Z","seq":3,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":0}}
+{"ts":"2026-11-30T05:04:40.452Z","seq":4,"actor":"agent","kind":"observation","summary":"PR #418: Bump date-utils and tidy logging","details":{"author":"kestrel-dev","comments":0}}
+{"ts":"2026-11-30T05:04:40.452Z","seq":5,"actor":"agent","kind":"observation","summary":"No local checkout available; tests skipped (live mode without --checkout).","details":{}}
+{"ts":"2026-11-30T05:04:40.452Z","seq":6,"actor":"agent","kind":"tool_call","summary":"model call (round 1, backend shim)","details":{"action":"model_call"}}
+{"ts":"2026-11-30T05:04:41.827Z","seq":7,"actor":"agent","kind":"error","summary":"failed: model_call","details":{"action":"model_call","error":"shim exited 1: ","duration_ms":1375}}
+{"ts":"2026-11-30T05:04:41.827Z","seq":8,"actor":"agent","kind":"error","summary":"Run failed: shim exited 1: ","details":{}}

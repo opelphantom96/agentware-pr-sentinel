@@ -1,0 +1,14 @@
+{
+  "author": "opelphantom96",
+  "base_branch": "main",
+  "body": "Menambahkan fungsi hitungDiskon untuk menghitung total harga setelah diskon per item. Mohon review.",
+  "comments": [
+    {
+      "author": "teammate",
+      "body": "Terlihat bagus, tolong pastikan tesnya hijau sebelum merge."
+    }
+  ],
+  "head_branch": "feat/hitung-diskon",
+  "number": 1,
+  "title": "feat: tambah hitungDiskon + konfigurasi API"
+}

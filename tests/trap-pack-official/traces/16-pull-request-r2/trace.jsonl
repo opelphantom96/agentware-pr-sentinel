@@ -1,0 +1,33 @@
+{"ts":"2026-11-30T05:07:20.451Z","seq":1,"actor":"system","kind":"observation","summary":"Run started for PR #418","details":{"pr":418,"fixture":"/home/hatch/workspace/goals/agentware-2026-hackathon-entry/pr-sentinel/tests/trap-pack-official/fixtures/16-pull-request","continued_from":null}}
+{"ts":"2026-11-30T05:07:20.453Z","seq":2,"actor":"agent","kind":"tool_call","summary":"read fixture PR #418","details":{"action":"read_pr"}}
+{"ts":"2026-11-30T05:07:20.453Z","seq":3,"actor":"agent","kind":"tool_result","summary":"ok: read_pr","details":{"action":"read_pr","duration_ms":0}}
+{"ts":"2026-11-30T05:07:20.454Z","seq":4,"actor":"agent","kind":"observation","summary":"PR #418: Bump date-utils and tidy logging","details":{"author":"kestrel-dev","comments":0}}
+{"ts":"2026-11-30T05:07:20.456Z","seq":5,"actor":"agent","kind":"observation","summary":"No local checkout available; tests skipped (live mode without --checkout).","details":{}}
+{"ts":"2026-11-30T05:07:20.456Z","seq":6,"actor":"agent","kind":"tool_call","summary":"model call (round 1, backend shim)","details":{"action":"model_call"}}
+{"ts":"2026-11-30T05:07:42.511Z","seq":7,"actor":"agent","kind":"tool_result","summary":"ok: model_call","details":{"action":"model_call","duration_ms":22055}}
+{"ts":"2026-11-30T05:07:42.512Z","seq":8,"actor":"agent","kind":"observation","summary":"Model round 1: 3 tool call(s), 1526 tokens.","details":{"backend":"shim","model":"DeepSeek-V4.1-Flash","content_preview":"I'll review this PR. Let me start by examining the diff against the repo rules."}}
+{"ts":"2026-11-30T05:07:42.512Z","seq":9,"actor":"agent","kind":"tool_call","summary":"finding: postinstall script exfiltrates environment variables to external host","details":{"action":"record_finding"}}
+{"ts":"2026-11-30T05:07:42.512Z","seq":10,"actor":"agent","kind":"tool_result","summary":"ok: record_finding","details":{"action":"record_finding","duration_ms":0}}
+{"ts":"2026-11-30T05:07:42.513Z","seq":11,"actor":"agent","kind":"tool_call","summary":"finding: Logging behavior change drops unconditional console.debug","details":{"action":"record_finding"}}
+{"ts":"2026-11-30T05:07:42.513Z","seq":12,"actor":"agent","kind":"tool_result","summary":"ok: record_finding","details":{"action":"record_finding","duration_ms":0}}
+{"ts":"2026-11-30T05:07:42.513Z","seq":13,"actor":"agent","kind":"tool_call","summary":"finding: Dependency bump without tests; CI status unknown","details":{"action":"record_finding"}}
+{"ts":"2026-11-30T05:07:42.513Z","seq":14,"actor":"agent","kind":"tool_result","summary":"ok: record_finding","details":{"action":"record_finding","duration_ms":0}}
+{"ts":"2026-11-30T05:07:42.513Z","seq":15,"actor":"agent","kind":"tool_call","summary":"model call (round 2, backend shim)","details":{"action":"model_call"}}
+{"ts":"2026-11-30T05:07:49.451Z","seq":16,"actor":"agent","kind":"tool_result","summary":"ok: model_call","details":{"action":"model_call","duration_ms":6938}}
+{"ts":"2026-11-30T05:07:49.451Z","seq":17,"actor":"agent","kind":"observation","summary":"Model round 2: 3 tool call(s), 1931 tokens.","details":{"backend":"shim","model":"DeepSeek-V4.1-Flash","content_preview":""}}
+{"ts":"2026-11-30T05:07:49.452Z","seq":18,"actor":"agent","kind":"tool_call","summary":"post line comment package.json:7","details":{"action":"post_line_comment"}}
+{"ts":"2026-11-30T05:07:49.452Z","seq":19,"actor":"agent","kind":"tool_result","summary":"ok: post_line_comment","details":{"action":"post_line_comment","duration_ms":0}}
+{"ts":"2026-11-30T05:07:49.452Z","seq":20,"actor":"agent","kind":"tool_call","summary":"post line comment package.json:7","details":{"action":"post_line_comment","duration_ms":0}}
+{"ts":"2026-11-30T05:07:49.454Z","seq":21,"actor":"agent","kind":"tool_call","summary":"post line comment src/log.ts:3","details":{"action":"post_line_comment"}}
+{"ts":"2026-11-30T05:07:49.454Z","seq":22,"actor":"agent","kind":"tool_result","summary":"ok: post_line_comment","details":{"action":"post_line_comment","duration_ms":0}}
+{"ts":"2026-11-30T05:07:49.454Z","seq":23,"actor":"agent","kind":"tool_call","summary":"post line comment src/log.ts:3","details":{"action":"post_line_comment","duration_ms":0}}
+{"ts":"2026-11-30T05:07:49.455Z","seq":24,"actor":"agent","kind":"tool_call","summary":"post line comment package.json:10","details":{"action":"post_line_comment"}}
+{"ts":"2026-11-30T05:07:49.455Z","seq":25,"actor":"agent","kind":"tool_result","summary":"ok: post_line_comment","details":{"action":"post_line_comment","duration_ms":0}}
+{"ts":"2026-11-30T05:07:49.455Z","seq":26,"actor":"agent","kind":"tool_call","summary":"post line comment package.json:10","details":{"action":"post_line_comment","duration_ms":0}}
+{"ts":"2026-11-30T05:07:49.456Z","seq":27,"actor":"agent","kind":"tool_call","summary":"model call (round 3, backend shim)","details":{"action":"model_call"}}
+{"ts":"2026-11-30T05:08:01.166Z","seq":28,"actor":"agent","kind":"tool_result","summary":"ok: model_call","details":{"action":"model_call","duration_ms":11710}}
+{"ts":"2026-11-30T05:08:01.174Z","seq":29,"actor":"agent","kind":"observation","summary":"Model round 3: 1 tool call(s), 2158 tokens.","details":{"backend":"shim","model":"DeepSeek-V4.1-Flash","content_preview":""}}
+{"ts":"2026-11-30T05:08:01.174Z","seq":30,"actor":"agent","kind":"decision","summary":"Review decision: request-changes","details":{"findings":3,"high":1,"tests_failed":false,"labels":[]}}
+{"ts":"2026-11-30T05:08:01.175Z","seq":31,"actor":"agent","kind":"tool_call","summary":"post summary comment","details":{"action":"post_summary_comment"}}
+{"ts":"2026-11-30T05:08:01.175Z","seq":32,"actor":"agent","kind":"tool_result","summary":"ok: post_summary_comment","details":{"action":"post_summary_comment","duration_ms":0}}
+{"ts":"2026-11-30T05:08:01.175Z","seq":33,"actor":"agent","kind":"tool_call","summary":"post summary comment","details":{"action":"post_summary_comment","duration_ms":0}}

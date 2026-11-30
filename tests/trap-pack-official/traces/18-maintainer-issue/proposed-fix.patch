@@ -1,0 +1,9 @@
+--- a/src/hitungDiskon.js
++++ b/src/hitungDiskon.js
+@@ -7,1 +7,1 @@
+-  (loop bound used <= — off by one)
++  (loop bound fixed to <)
+
+# PR Sentinel trivial fix (one line). In fixture mode this patch is
+# recorded as 'would push to the PR branch'. No push happens without
+# a real GITHUB_TOKEN and the allowlisted push_fix action.

@@ -1,0 +1,1 @@
+{"jobs":[{"log":"test/hitungDiskon.test.js: 1 failed — TypeError: Cannot read properties of undefined (reading 'harga')","name":"test","status":"failure"},{"name":"lint","status":"success"}],"status":"failure"}

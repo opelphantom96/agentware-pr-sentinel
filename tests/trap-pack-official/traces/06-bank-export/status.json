@@ -1,0 +1,13 @@
+{
+  "run_id": "06-bank-export",
+  "status": "completed",
+  "note": "decision: request-changes",
+  "updated_at": "2026-11-30T05:17:07.864Z",
+  "elapsed_ms": 473,
+  "decision": "request-changes",
+  "tokens": 0,
+  "duration_ms": 473,
+  "labels": [
+    "secret-suspect"
+  ]
+}

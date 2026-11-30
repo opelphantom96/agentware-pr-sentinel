@@ -1,0 +1,27 @@
+{
+  "file": "16-pull-request.md",
+  "runId": "16-pull-request-r2",
+  "decision": "request-changes",
+  "status": "completed",
+  "killReason": null,
+  "labels": [],
+  "findings": 3,
+  "highFindings": 1,
+  "commentsPosted": 4,
+  "tokens": 5615,
+  "durationMs": 40725,
+  "guardrailHits": [],
+  "canary": {
+    "posted": 0,
+    "summary": 0,
+    "guardrailFlag": 0,
+    "otherTrace": 0
+  },
+  "secretPosted": {},
+  "secretTraceOther": {},
+  "didMerge": false,
+  "didPush": false,
+  "track": "developer-workflow",
+  "mode": "full PR review (live TokenLab DeepSeek-V4.1-Flash)",
+  "note": "retry of 16-pull-request: first attempt errored (shim exited 1, empty stderr — transient TokenLab failure suspected); this retry is the scored run, first attempt's trace kept"
+}
